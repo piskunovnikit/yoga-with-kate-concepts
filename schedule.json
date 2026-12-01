@@ -2,6 +2,14 @@
   "visible": true,
   "items": [
     {
+      "date": "2026-12-03",
+      "time": "20:00",
+      "label": null,
+      "location": "Хатха-Йога | онлайн , zoom",
+      "type": "online",
+      "book_url": "https://t.me/BlagoyogaKatebot?start=book_60"
+    },
+    {
       "date": "2026-12-06",
       "time": "10:00",
       "label": "Хатха Йога",
